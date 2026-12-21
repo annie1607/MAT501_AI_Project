@@ -1,0 +1,35 @@
+
+ROOT: SELECTOR
+|
+|-- 1. GUARDIAN DEFENCE
+|     |
+|     |-- Player attacking?
+|     |-- Block if conditions are met
+|     |-- Counterattack after player stops
+|
+|-- 2. ENEMY ATTACK
+|     |
+|     |-- Is target valid and in range?
+|     |
+|     |-- BERSERKER
+|     |     |-- Normal health: normal combo
+|     |     |-- Low health: faster, longer combos
+|     |
+|     |-- GUARDIAN
+|     |     |-- Controlled counterattack
+|     |
+|     |-- WARDEN
+|           |
+|           |-- Health above 50%
+|           |     |-- Heavy swipe attack
+|           |
+|           |-- Health at or below 50%
+|                 |-- Faster attack recovery
+|                 |-- Increased movement speed
+|                 |-- More aggressive attack selection
+|
+|-- 3. APPROACH PLAYER
+      |
+      |-- Target valid?
+      |-- Outside attack range?
+      |-- MoveToActor(Player)

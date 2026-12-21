@@ -1,0 +1,16 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio generated files
+.vs/
+*.sln
+*.slnx
+*.VC.db
+*.VC.VC.opendb
+
+# IDE files
+.idea/
+.vscode/
